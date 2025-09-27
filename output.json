@@ -1,0 +1,27 @@
+[
+    {
+        "method": "AES",
+        "key": "ClaveSecreta123",
+        "message": "No soy un pajaro y ninguna red me atrapa Soy un ser humano libre con una voluntad independiente"
+    },
+    {
+        "method": "AES",
+        "key": "ClaveSecreta123",
+        "message": "Es preciso reirse de las cosas para mantener el equilibrio"
+    },
+    {
+        "method": "AES",
+        "key": "ClaveSecreta123",
+        "message": "Crees que sabes todas tus posibilidades. Entonces, otras personas llegan a tu vida y de repente hay muchas más"
+    },
+    {
+        "method": "AES",
+        "key": "ClaveSecreta123",
+        "message": "Sea lo que sea de lo que estén hechas nuestras almas, la tuya y la mía están hechas de lo mismo"
+    },
+    {
+        "method": "AES",
+        "key": "ClaveSecreta123",
+        "message": "on nuestras elecciones las que muestran quiénes somos realmente, mucho más que nuestras habilidades"
+    }
+]
